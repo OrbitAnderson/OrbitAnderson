@@ -1,16 +1,33 @@
-## Hi there 👋
+# Greetings, I'm OrbitAnderson ✨
 
-<!--
-**OrbitAnderson/OrbitAnderson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Always be shipping. Frontend developer.
 
-Here are some ideas to get you started:
+I'm a frontend developer. Runs on caffeine and curiosity. Writing from Nanjing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Beyond code
+
+- Enjoys birdwatching
+- A firm believer in good documentation
+
+## Daily drivers
+
+- Zig
+- Ruby
+- Scala
+- TypeScript & Next.js
+- Rust
+- Swift & iOS
+- HTML & CSS
+
+## About me
+
+- 🔭 Currently building a weekend experiment
+- 🌱 Learning Latvian and Polish
+
+## What I'm up to
+
+- 📚 Learning C and Go
+- 🧪 Exploring Python
+- 🔨 Building a Rust rewrite of something
+
+_Happy coding!_
